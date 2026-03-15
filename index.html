@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KURO — Bar à Sushi & Cocktails | Montréal</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@400;500;600;700;800&family=Inter:wght@200;300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Curseur custom -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-follower" id="cursor-follower"></div>
+
+  <!-- Navigation -->
+  <nav class="nav" id="nav">
+    <div class="nav-logo">
+      <span class="logo-jp">黒</span>
+      <span class="logo-en">KURO</span>
+    </div>
+    <div class="nav-links">
+      <a href="#about">Concept</a>
+      <a href="#menu">Menu</a>
+      <a href="#reservation" class="nav-cta">Réserver</a>
+    </div>
+  </nav>
+
+  <!-- Hero : animation cocktail scroll-driven -->
+  <section class="hero" id="hero">
+    <div class="hero-canvas-wrap">
+      <canvas id="cocktail-canvas"></canvas>
+    </div>
+    <div class="hero-overlay"></div>
+    <div class="hero-content" id="hero-content">
+      <p class="hero-kana">おもてなし</p>
+      <h1 class="hero-title">
+        <span class="line">L'art</span>
+        <span class="line italic">japonais.</span>
+      </h1>
+      <p class="hero-sub">Bar à sushi omakase & cocktails signature. Montréal.</p>
+      <a href="#reservation" class="btn-primary">Réserver une table</a>
+    </div>
+    <div class="hero-scroll-cue">
+      <span>Défiler</span>
+      <div class="cue-line"></div>
+    </div>
+  </section>
+
+  <!-- Séparateur tagline -->
+  <div class="tagline-strip">
+    <div class="tagline-track">
+      <span>SUSHI · OMAKASE · COCKTAILS · MONTRÉAL · KURO · 黒 · SUSHI · OMAKASE · COCKTAILS · MONTRÉAL · KURO · 黒 ·&nbsp;</span>
+      <span aria-hidden="true">SUSHI · OMAKASE · COCKTAILS · MONTRÉAL · KURO · 黒 · SUSHI · OMAKASE · COCKTAILS · MONTRÉAL · KURO · 黒 ·&nbsp;</span>
+    </div>
+  </div>
+
+  <!-- Section concept -->
+  <section class="about" id="about">
+    <div class="about-text">
+      <p class="section-label">LE CONCEPT</p>
+      <h2 class="section-title">Noir.<br><em>Précis.</em><br>Mémorable.</h2>
+      <p class="section-text">KURO est un temple de la précision japonaise implanté au cœur de Montréal. Chaque pièce est sélectionnée à la main. Chaque cocktail, composé avec la même rigueur qu'un accord musical.</p>
+      <p class="section-text">Seize places. Un seul service. Votre soirée entière.</p>
+      <a href="#menu" class="btn-ghost">Voir le menu →</a>
+    </div>
+    <div class="about-visual">
+      <div class="about-card">
+        <div class="about-card-number">16</div>
+        <div class="about-card-label">Places par service</div>
+      </div>
+      <div class="about-card">
+        <div class="about-card-number">12</div>
+        <div class="about-card-label">Pièces omakase</div>
+      </div>
+      <div class="about-card">
+        <div class="about-card-number">8</div>
+        <div class="about-card-label">Cocktails signature</div>
+      </div>
+      <div class="about-card">
+        <div class="about-card-number">5★</div>
+        <div class="about-card-label">Note Google</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section menu -->
+  <section class="menu-section" id="menu">
+    <div class="menu-header">
+      <p class="section-label">LE MENU</p>
+      <h2 class="section-title">Omakase<br><em>12 pièces</em></h2>
+    </div>
+    <div class="menu-cols">
+      <div class="menu-col">
+        <p class="menu-col-title">SUSHI</p>
+        <div class="menu-item">
+          <span class="menu-item-name">Otoro</span>
+          <span class="menu-item-desc">Thon gras de l'Atlantique, vinaigrette ponzu</span>
+        </div>
+        <div class="menu-item">
+          <span class="menu-item-name">Uni</span>
+          <span class="menu-item-desc">Oursin de Hokkaido, fleur de sel, yuzu zeste</span>
+        </div>
+        <div class="menu-item">
+          <span class="menu-item-name">Wagyu</span>
+          <span class="menu-item-desc">Bœuf A5, torché, sauce truffe noire</span>
+        </div>
+        <div class="menu-item">
+          <span class="menu-item-name">Hamachi</span>
+          <span class="menu-item-desc">Sériole jaune, jalapeño, huile sésame</span>
+        </div>
+        <div class="menu-item">
+          <span class="menu-item-name">Ikura</span>
+          <span class="menu-item-desc">Œufs de saumon marinés saké, shiso</span>
+        </div>
+        <div class="menu-item">
+          <span class="menu-item-name">Hotate</span>
+          <span class="menu-item-desc">Saint-Jacques de Bretagne, beurre nori</span>
+        </div>
+      </div>
+      <div class="menu-divider"></div>
+      <div class="menu-col">
+        <p class="menu-col-title">COCKTAILS</p>
+        <div class="menu-item">
+          <span class="menu-item-name">Kuro Negroni</span>
+          <span class="menu-item-desc">Gin Roku, Campari noir, vermouth fumé, charbon actif</span>
+        </div>
+        <div class="menu-item">
+          <span class="menu-item-name">Yuzu Highball</span>
+          <span class="menu-item-desc">Whisky japonais, yuzu frais, eau pétillante, shiso</span>
+        </div>
+        <div class="menu-item">
+          <span class="menu-item-name">Sakura Sour</span>
+          <span class="menu-item-desc">Shochu, cerise, citron, blanc d'œuf, lavande</span>
+        </div>
+        <div class="menu-item">
+          <span class="menu-item-name">Togarashi Mule</span>
+          <span class="menu-item-desc">Vodka, gingembre, lime, piment togarashi</span>
+        </div>
+        <div class="menu-item">
+          <span class="menu-item-name">Umeshu Old Fashioned</span>
+          <span class="menu-item-desc">Bourbon, ume, orange, bitters amargo</span>
+        </div>
+        <div class="menu-item">
+          <span class="menu-item-name">Matcha Martini</span>
+          <span class="menu-item-desc">Vodka, matcha cérémonie, lait d'avoine, sésame noir</span>
+        </div>
+      </div>
+    </div>
+    <div class="menu-footer">
+      <div class="menu-price-block">
+        <span class="price">145 <sup>$</sup></span>
+        <span class="price-label">par personne · omakase complet</span>
+      </div>
+      <div class="menu-price-block">
+        <span class="price">22 <sup>$</sup></span>
+        <span class="price-label">par cocktail signature</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Citation -->
+  <div class="quote-section">
+    <blockquote class="quote">
+      <span class="quote-jp">「一期一会」</span>
+      <p>Une rencontre, une fois dans la vie.</p>
+      <cite>— Philosophie KURO</cite>
+    </blockquote>
+  </div>
+
+  <!-- Réservation -->
+  <section class="reservation" id="reservation">
+    <div class="reservation-bg-kanji">黒</div>
+    <div class="reservation-content">
+      <p class="section-label">RÉSERVATIONS</p>
+      <h2 class="section-title">Votre table<br><em>vous attend.</em></h2>
+      <p class="reservation-note">Seize places disponibles par service. Réservation recommandée 2 à 3 semaines à l'avance. Événements privés sur demande.</p>
+      <div class="reservation-actions">
+        <a href="tel:+15141234567" class="btn-primary">Appeler le (514) 123-4567</a>
+        <a href="mailto:reservations@kuromtl.ca" class="btn-ghost">Écrire un message →</a>
+      </div>
+      <div class="hours-grid">
+        <div class="hours-row">
+          <span class="hours-day">Mercredi – Jeudi</span>
+          <span class="hours-line"></span>
+          <span class="hours-time">18h – 22h</span>
+        </div>
+        <div class="hours-row">
+          <span class="hours-day">Vendredi – Samedi</span>
+          <span class="hours-line"></span>
+          <span class="hours-time">17h30 – 23h</span>
+        </div>
+        <div class="hours-row">
+          <span class="hours-day">Dimanche – Mardi</span>
+          <span class="hours-line"></span>
+          <span class="hours-time">Fermé</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <div class="footer-logo"><span class="logo-jp">黒</span> KURO</div>
+        <p>Bar à Sushi & Cocktails<br>Montréal, Québec</p>
+      </div>
+      <div class="footer-info">
+        <p>1234 Rue Saint-Laurent<br>Montréal, QC H2X 2S7</p>
+        <p><a href="tel:+15141234567">(514) 123-4567</a></p>
+        <p><a href="mailto:reservations@kuromtl.ca">reservations@kuromtl.ca</a></p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 KURO Montréal · Site réalisé par <strong>ZK Agency</strong></p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
